@@ -1,0 +1,37 @@
+\documentclass[12pt, a4paper, twoside, openright]{report}
+\input{preamble.tex}
+
+
+% ============= Document ============= %
+\begin{document}
+
+% =========== Frontespizio =========== %
+\input{frontespizio}
+\blankpage
+\blankpage
+\restoregeometry
+
+% ============== Indice ============== %
+\pagenumbering{roman}
+\tableofcontents
+\listoffigures
+\listoftables
+\afterpage{\blankpage}
+\newpage
+\pagenumbering{arabic}
+
+% ============= Capitoli ============= %
+\input{introduzione.tex}
+\input{capitolo1.tex}
+\input{capitolo2.tex}
+\input{capitolo3.tex}
+\input{conclusione.tex}
+
+% =========== Bibliografia =========== %
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+
+% =========== Ringraziamenti =========== %
+\input{ringraziamenti.tex}
+
+\end{document}

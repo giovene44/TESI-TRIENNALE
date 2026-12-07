@@ -1,0 +1,37 @@
+# LaTeX build files (the thesis PDF is kept once, in the top folder)
+*.aux
+*.toc
+*.lof
+*.lot
+*.fls
+*.out
+*.blg
+*.bbl
+*.fdb_latexmk
+*.synctex.gz
+texput.log
+tesi_Giorgio_Venezia/main.pdf
+
+# LTspice and other generated output
+*.raw
+*.log
+
+# Python and Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# HTML exports of notebooks
+script/analisi_muoni/analisi_waveform.html
+script/caratterizzazione_sipm/analisi_dataset.html
+
+# Raw oscilloscope waveforms: kept on my computer, shared as zip archives in script/analisi_muoni/data/
+script/analisi_muoni/data/*/
+script/analisi_muoni/landau/20*/
+script/analisi_muoni/landau.zip
+
+# Editors and operating system
+.DS_Store
+Thumbs.db
+.vscode/
+*.code-workspace
